@@ -24,13 +24,13 @@ Aspiring Software Engineer with knowledge of C Programming and Core Java, curren
 
 ## 👨‍💻 About Me
 
-* 🔹 Currently learning **C, Embedded C, Core Java, Git, GitHub, and Data Structures & Algorithms (DSA)**
+* 🔹 Completed **C Programming** and currently learning **Core Java, Object-Oriented Programming (OOP), and Data Structures & Algorithms (DSA)**
+* 🔹 Familiar with **Git and GitHub** for version control and project management
 * 🔹 Completed an **IoT Internship at Emertxe**
-* 🔹 Built a **Bluetooth Smart Light Control System** using **Arduino UNO and HC-05 Bluetooth Module**
-* 🔹 Practicing **Java and C programming** to strengthen my coding and problem-solving skills
-* 🔹 Actively solving problems on **LeetCode** and sharing my coding journey on **GitHub**
-* 🔹 Interested in **Embedded Systems, Firmware Development, and Software Development**
-
+* 🔹 Built a **Bluetooth Smart Light Control System** using Arduino UNO and HC-05 Bluetooth Module
+* 🔹 Practicing **Java programming and problem-solving** to strengthen my coding skills
+* 🔹 Actively solving coding problems on **LeetCode** and sharing my learning journey on **GitHub**
+* 🔹 Interested in **Software Development, Java Development, and Backend Development**
 
 -------------------------------------------------------------------------------
 
