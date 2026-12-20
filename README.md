@@ -7,7 +7,7 @@ Electronics Engineering Student | Software Developer Aspirant | C & Java Program
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;Electronics+%26+Telecommunication+Engineering+Student;Aspiring+Software+Developer;Learning+Core+Java+%26+OOP;Practicing+Java+Programming;Keep+Learning+%F0%9F%9A%80" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3500&pause=1000&color=00F7FF&center=true&vCenter=true&width=1000&lines=Welcome+to+my+GitHub+Profile!;Electronics+%26+Telecommunication+Engineering+Student;Aspiring+Software+Developer;Learning+Core+Java+%26+OOP;Practicing+Java+Programming;Keep+Learning+%F0%9F%9A%80" />
 </p>
 
 <p align="center">
