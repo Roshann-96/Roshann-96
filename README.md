@@ -24,7 +24,7 @@ Aspiring Software Engineer with knowledge of C Programming and Core Java, curren
 
 ## 👨‍💻 About Me
 
-* 🔹 Completed **C Programming** and currently learning **Core Java, Object-Oriented Programming (OOP), and Data Structures & Algorithms (DSA)**
+* 🔹 Completed **C Programming** and currently learning **Core Java, Object-Oriented Programming (OOP), and   Data Structures & Algorithms (DSA)**
 * 🔹 Familiar with **Git and GitHub** for version control and project management
 * 🔹 Completed an **IoT Internship at Emertxe**
 * 🔹 Built a **Bluetooth Smart Light Control System** using Arduino UNO and HC-05 Bluetooth Module
